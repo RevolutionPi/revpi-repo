@@ -1,0 +1,5 @@
+# Releases are signed by KUNBUS staff on behalf of the maintainer address and
+# the +debXX+N suffix marks our distribution specific build. These uploads are
+# no NMUs.
+no-nmu-in-changelog
+source-nmu-has-incorrect-version-number *

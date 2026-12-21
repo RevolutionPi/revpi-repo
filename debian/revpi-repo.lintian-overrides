@@ -1,0 +1,3 @@
+# Purpose of this package is to ship the APT source of the Revolution Pi
+# package repository.
+package-installs-apt-sources [etc/apt/sources.list.d/revpi.sources]

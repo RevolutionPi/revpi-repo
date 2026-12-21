@@ -2,11 +2,11 @@ Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Upstream-Name: revpi-repo
 
 Files: *
-Copyright: 2016-2021 Kunbus GmbH
+Copyright: 2016-2026 Kunbus GmbH
 License: GPL-2.0+
 
 Files: debian/*
-Copyright: 2016-2021 Kunbus GmbH
+Copyright: 2016-2026 Kunbus GmbH
 License: GPL-2.0+
 
 License: GPL-2.0+

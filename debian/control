@@ -1,15 +1,13 @@
 Source: revpi-repo
 Section: electronics
-Priority: optional
-Rules-Requires-Root: no
 Build-Depends:
   cmake,
-  debhelper-compat (= 13)
-Standards-Version: 4.6.2
+  debhelper-compat (= 14)
+Standards-Version: 4.7.4
 Maintainer: KUNBUS GmbH <support@kunbus.com>
 Homepage: https://revolutionpi.com/
 Vcs-Browser: https://gitlab.com/RevolutionPi/revpi-repo
-Vcs-Git: https://gitlab.com/RevolutionPi/revpi-repo.git -b debian/trixie
+Vcs-Git: https://gitlab.com/RevolutionPi/revpi-repo.git -b debian/forky
 
 Package: revpi-repo
 Architecture: all
